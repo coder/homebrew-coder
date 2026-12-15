@@ -4,15 +4,15 @@ class Coder < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_darwin_arm64.zip"
-      sha256 "ca832ca4a393ae5badd56613ecf96b2b093291910ef1126452e400ec3d2b9754"
+      url "https://github.com/coder/coder/releases/download/v2.40.2/coder_2.40.2_darwin_arm64.zip"
+      sha256 "fa680554857dfd0b4cdfd91bf1c06224c422d7188570d6a60d12c53f89144b68"
     else
-      url "https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_darwin_amd64.zip"
-      sha256 "c4249c27d113343564b3beddf5a510f7f071fe052277d167d39c1d34c7396a07"
+      url "https://github.com/coder/coder/releases/download/v2.40.2/coder_2.40.2_darwin_amd64.zip"
+      sha256 "a69678364a9e29707022d97111af292feb32f49a5d81516f2e7adf708164c5a9"
     end
   else
-    url "https://github.com/coder/coder/releases/download/v2.40.1/coder_2.40.1_linux_amd64.tar.gz"
-    sha256 "904ed4ffd982218ba733e06f2a62af96d1d6675fbb8f5758cc24d15db1c53b5e"
+    url "https://github.com/coder/coder/releases/download/v2.40.2/coder_2.40.2_linux_amd64.tar.gz"
+    sha256 "45cced9f3ee93111ebc88b3d38cf0a0d85b0e3bb83a66c1bea9fa8af55ceda6b"
   end
 
   def install
